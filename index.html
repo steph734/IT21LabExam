@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caesar Cipher Lab Exam</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page">
+        <aside class="intro-card">
+            <p class="eyebrow">Lab Exercise 1</p>
+            <h1>Student Identity Cipher</h1>
+            <p class="subtitle">Enter a full name, year level, course, and key N. The app combines them as FULL NAME | YEAR | COURSE, then shifts only letters A-Z.</p>
+
+            <div class="chip-row">
+                <span class="chip">Caesar Cipher</span>
+                <span class="chip">A-Z only</span>
+                <span class="chip">1 to 25</span>
+            </div>
+        </aside>
+
+        <section class="workspace">
+            <div class="form-panel">
+                <div class="form-grid">
+                    <label class="field field-full">
+                        <span>Full Name</span>
+                        <input type="text" id="fullName" placeholder="Glenn Angelo Oliva" value="Glenn Angelo Oliva">
+                    </label>
+
+                    <label class="field">
+                        <span>Year Level</span>
+                        <input type="text" id="year" placeholder="3rd Year" value="3rd Year">
+                    </label>
+
+                    <label class="field">
+                        <span>Course</span>
+                        <input type="text" id="course" placeholder="BSIT" value="BSIT">
+                    </label>
+
+                    <label class="field field-full">
+                        <span>Key N</span>
+                        <input type="number" id="shift" value="3" min="1" max="25">
+                    </label>
+                </div>
+
+                <div class="button-row">
+                    <button id="encryptBtn" class="btn btn-primary">Encrypt</button>
+                    <button id="decryptBtn" class="btn btn-secondary">Decrypt</button>
+                    <button id="clearBtn" class="btn btn-ghost">Clear</button>
+                </div>
+            </div>
+
+            <div class="output-grid">
+                <section class="result-card result-card-input">
+                    <h2>Plaintext</h2>
+                    <textarea id="plaintextDisplay" readonly spellcheck="false">-</textarea>
+                </section>
+
+                <section class="result-card result-card-output">
+                    <h2>Ciphertext</h2>
+                    <textarea id="ciphertextDisplay" readonly spellcheck="false">-</textarea>
+                </section>
+
+                <section class="result-card result-card-wide">
+                    <h2>Decrypted Plaintext</h2>
+                    <textarea id="decryptedDisplay" readonly spellcheck="false">-</textarea>
+                </section>
+            </div>
+
+            <p class="note">Only alphabetic characters are shifted. Numbers, spaces, and symbols remain unchanged.</p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
